@@ -70,7 +70,7 @@ This application provides a complete medical shopping experience where users can
 - Dart
 - Material Design
 - State Management (setState / basic logic)
-- SharedPreferences (for theme persistence, if used)
+- SharedPreferences (for theme persistence)
 
 ---
 
