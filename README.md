@@ -100,7 +100,7 @@ lib/
 Clone the repository:
 
 ```bash
-git clone https://github.com/umar763465/flutter-medical-store-app.git
+git clone https://github.com/umarjawad123/flutter-medical-store-app.git
 
 Navigate to project folder:
 cd flutter-medical-store-app
